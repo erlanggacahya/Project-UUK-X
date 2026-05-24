@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html" class="leftbar-active">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Box Model & Layout CSS</h1>
+                    <p>Dalam CSS, setiap elemen HTML dianggap sebagai sebuah kotak atau box. Konsep ini disebut Box Model. Dengan memahami box model dan layout CSS, kamu dapat mengatur ukuran, jarak, posisi, dan tata letak elemen pada halaman website dengan lebih rapi.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Box Model?</h2>
+                    <p>Box Model adalah konsep dasar CSS yang menganggap setiap elemen HTML sebagai sebuah kotak.
+                        <br>
+                    Setiap kotak memiliki beberapa bagian seperti content, padding, border, dan margin.</p>
+
+                        <div class="materi-card">
+                            <pre>
++-------------------+
+|      Margin       |
+|  +-------------+  |
+|  |   Border    |  |
+|  | +---------+ |  |
+|  | | Padding | |  |
+|  | | Content | |  |
+|  | +---------+ |  |
+|  +-------------+  |
++-------------------+
+                            </pre>
+                        </div>
+
+                    <p>Semua elemen HTML menggunakan konsep box model.</p>
+
+                    <h2 class="isi-subbab" id="2">Bagian-Bagian Box Model</h2>
+                    <p>Box model terdiri dari beberapa bagian utama:</p>
+
+                        <ul>
+                            <li><b>Content</b> : Isi utama elemen</li>
+                            <li><b>Padding</b> : Jarak antara content dan border</li>
+                            <li><b>Border</b> : Garis pembatas elemen</li>
+                            <li><b>Margin</b> : Jarak luar antar elemen</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Content</h2>
+                    <p>Content adalah isi utama dari sebuah elemen seperti teks, gambar, atau video.</p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    width: 200px;
+    height: 100px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Property <b>width</b> digunakan untuk mengatur lebar, sedangkan <b>height</b> digunakan untuk mengatur tinggi elemen.</p>
+
+                    <h2 class="isi-subbab" id="4">Padding</h2>
+                    <p>Padding adalah jarak antara isi elemen dengan border.</p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    padding: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Isi elemen akan memiliki jarak ke dalam sebesar 20 pixel.</p>
+
+                    <p>Padding dapat diatur per sisi:</p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="5">Border</h2>
+                    <p>Border digunakan untuk membuat garis di sekitar elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    border: 2px solid black;
+}
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>2px</b> : Ketebalan border</li>
+                            <li><b>solid</b> : Jenis garis</li>
+                            <li><b>black</b> : Warna border</li>
+                        </ul>
+                    </p>
+
+                    <p>Jenis border yang sering digunakan:</p>
+
+                        <ul>
+                            <li><b>solid</b> : Garis biasa</li>
+                            <li><b>dashed</b> : Garis putus-putus</li>
+                            <li><b>dotted</b> : Garis titik-titik</li>
+                            <li><b>double</b> : Garis ganda</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="6">Margin</h2>
+                    <p>Margin adalah jarak luar antar elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    margin: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan memiliki jarak luar sebesar 20 pixel.</p>
+
+                    <p>Margin juga dapat diatur per sisi:</p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="7">Perbedaan Padding dan Margin</h2>
+                    <p>Padding dan margin sering terlihat mirip, tetapi memiliki fungsi berbeda.</p>
+
+                        <ul>
+                            <li><b>Padding</b> : Jarak di dalam elemen</li>
+                            <li><b>Margin</b> : Jarak di luar elemen</li>
+                        </ul>
+
+                    <p>Padding mempengaruhi ukuran dalam box, sedangkan margin mengatur jarak antar elemen.</p>
+
+                    <h2 class="isi-subbab" id="8">Apa itu Layout CSS?</h2>
+                    <p>Layout CSS digunakan untuk mengatur posisi dan susunan elemen pada halaman website.</p>
+
+                    <p>Dengan layout CSS, elemen dapat diatur menjadi horizontal, vertikal, grid, dan berbagai bentuk tampilan lainnya.</p>
+
+                    <h2 class="isi-subbab" id="9">Property display</h2>
+                    <p>Property <b>display</b> digunakan untuk mengatur jenis tampilan elemen.</p>
+
+                    <p><b class="fs-4">A. Block</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    display: block;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen block akan memenuhi satu baris penuh.</p>
+
+                    <p><b class="fs-4">B. Inline</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+span{
+    display: inline;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen inline tidak memulai baris baru.</p>
+
+                    <p><b class="fs-4">C. Inline-block</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+div{
+    display: inline-block;
+}
+                            </pre>
+                        </div>
+
+                    <p>Inline-block dapat berada sejajar tetapi tetap memiliki ukuran.</p>
+
+                    <h2 class="isi-subbab" id="10">Menggunakan Flexbox</h2>
+                    <p>Flexbox adalah layout CSS modern yang mempermudah pengaturan posisi elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+}
+                            </pre>
+                        </div>
+
+                    <p>Semua elemen di dalam container akan tersusun secara horizontal.</p>
+
+                    <h2 class="isi-subbab" id="11">Property justify-content</h2>
+                    <p>Property <b>justify-content</b> digunakan untuk mengatur posisi horizontal elemen flexbox.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    justify-content: center;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan berada di tengah secara horizontal.</p>
+
+                    <p>Beberapa nilai justify-content:</p>
+
+                        <ul>
+                            <li><b>center</b> : Tengah</li>
+                            <li><b>space-between</b> : Jarak antar elemen</li>
+                            <li><b>space-around</b> : Jarak sekeliling elemen</li>
+                            <li><b>flex-start</b> : Posisi awal</li>
+                            <li><b>flex-end</b> : Posisi akhir</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="12">Property align-items</h2>
+                    <p>Property <b>align-items</b> digunakan untuk mengatur posisi vertikal elemen flexbox.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    align-items: center;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan berada di tengah secara vertikal.</p>
+
+                    <h2 class="isi-subbab" id="13">Menggunakan Gap</h2>
+                    <p>Property <b>gap</b> digunakan untuk memberi jarak antar elemen flexbox atau grid.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    gap: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Setiap elemen akan memiliki jarak 20 pixel.</p>
+
+                    <h2 class="isi-subbab" id="14">Mengatur Ukuran Box</h2>
+                    <p>Ukuran box dapat diatur menggunakan width dan height.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    width: 200px;
+    height: 100px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Box akan memiliki lebar 200 pixel dan tinggi 100 pixel.</p>
+
+                    <h2 class="isi-subbab" id="15">Border Radius</h2>
+                    <p>Property <b>border-radius</b> digunakan untuk membuat sudut elemen menjadi melengkung.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    border-radius: 10px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Semakin besar nilainya, sudut akan semakin bulat.</p>
+
+                    <h2 class="isi-subbab" id="16">Box Shadow</h2>
+                    <p>Property <b>box-shadow</b> digunakan untuk memberi bayangan pada elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    box-shadow: 0 0 10px gray;
+}
+                            </pre>
+                        </div>
+
+                    <p>Box akan memiliki efek bayangan.</p>
+
+                    <h2 class="isi-subbab" id="17">Contoh Layout Sederhana</h2>
+                    <p>Berikut contoh layout sederhana menggunakan flexbox:</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    gap: 20px;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen box akan tampil berjajar horizontal dengan jarak antar box.</p>
+
+                    <h2 class="isi-subbab" id="18">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar box model dan layout:</p>
+
+                        <ul>
+                            <li>Salah membedakan padding dan margin</li>
+                            <li>Lupa menambahkan satuan seperti px</li>
+                            <li>Ukuran box terlalu besar</li>
+                            <li>Salah menggunakan flexbox</li>
+                            <li>Lupa menambahkan display: flex</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    width: 200;
+}
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    width: 200px;
+}
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="19">Contoh Website Box Model & Layout</h2>
+                    <p>Berikut contoh sederhana penggunaan box model dan layout CSS:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+
+        &lt;style&gt;
+
+            .container{
+                display: flex;
+                gap: 20px;
+            }
+
+            .box{
+                width: 150px;
+                height: 150px;
+                background-color: blue;
+                border-radius: 10px;
+            }
+
+        &lt;/style&gt;
+
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;div class="container"&gt;
+
+            &lt;div class="box"&gt;&lt;/div&gt;
+
+            &lt;div class="box"&gt;&lt;/div&gt;
+
+            &lt;div class="box"&gt;&lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/body&gt;
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="20">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami box model dan layout CSS dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=i1FeOOhNnwU" class="materi-link">
+                            <img src="https://img.youtube.com/vi/i1FeOOhNnwU/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi box model dan layout CSS di atas membantu kamu memahami cara mengatur ukuran, jarak, dan tata letak elemen website menggunakan CSS. Teruslah berlatih agar semakin terbiasa membuat tampilan website yang rapi dan modern.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

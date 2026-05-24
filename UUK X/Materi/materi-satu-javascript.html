@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html" class="leftbar-active">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Dasar JavaScript</h1>
+                    <p>JavaScript adalah bahasa pemrograman yang digunakan untuk membuat website menjadi lebih interaktif. Dengan JavaScript, website dapat memberikan respon terhadap tindakan pengguna seperti klik tombol, mengisi form, menampilkan animasi, dan banyak fitur lainnya.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu JavaScript?</h2>
+                    <p>JavaScript adalah bahasa pemrograman yang berjalan di browser untuk membuat website menjadi interaktif.
+                        <br>
+                    Jika HTML digunakan untuk struktur website dan CSS digunakan untuk desain, maka JavaScript digunakan untuk memberikan fungsi dan interaksi.</p>
+
+                    <p>JavaScript sering disingkat menjadi <b>JS</b>.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi JavaScript</h2>
+                    <p>JavaScript memiliki banyak fungsi penting dalam pembuatan website:</p>
+
+                        <ul>
+                            <li>Membuat tombol interaktif</li>
+                            <li>Mengubah isi halaman website</li>
+                            <li>Membuat validasi form</li>
+                            <li>Membuat animasi</li>
+                            <li>Membuat popup dan notifikasi</li>
+                            <li>Membuat website lebih dinamis</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Cara Menambahkan JavaScript</h2>
+                    <p>JavaScript dapat ditambahkan menggunakan tag <b>&lt;script&gt;</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;script&gt;
+
+    alert("Halo Dunia");
+
+&lt;/script&gt;
+                            </pre>
+                        </div>
+
+                    <p>Kode JavaScript biasanya diletakkan sebelum penutup tag <b>&lt;/body&gt;</b>.</p>
+
+                    <h2 class="isi-subbab" id="4">Menampilkan Alert</h2>
+                    <p>Fungsi <b>alert()</b> digunakan untuk menampilkan popup pesan.</p>
+
+                        <div class="materi-card">
+                            <pre>
+alert("Selamat Datang");
+                            </pre>
+                        </div>
+
+                    <p>Browser akan menampilkan kotak popup berisi pesan.</p>
+
+                    <h2 class="isi-subbab" id="5">Console Log</h2>
+                    <p>Fungsi <b>console.log()</b> digunakan untuk menampilkan data pada console browser.</p>
+
+                        <div class="materi-card">
+                            <pre>
+console.log("Halo JavaScript");
+                            </pre>
+                        </div>
+
+                    <p>Console biasanya digunakan untuk debugging.</p>
+
+                    <h2 class="isi-subbab" id="6">Variabel JavaScript</h2>
+                    <p>Variabel digunakan untuk menyimpan data.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+
+console.log(nama);
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>let</b> : Membuat variabel</li>
+                            <li><b>nama</b> : Nama variabel</li>
+                            <li><b>"Budi"</b> : Isi variabel</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="7">Jenis Variabel</h2>
+                    <p>JavaScript memiliki beberapa cara membuat variabel:</p>
+
+                        <ul>
+                            <li><b>let</b> : Variabel yang dapat diubah</li>
+                            <li><b>const</b> : Variabel tetap</li>
+                            <li><b>var</b> : Cara lama membuat variabel</li>
+                        </ul>
+
+                    <p>Contoh:</p>
+
+                        <div class="materi-card">
+                            <pre>
+const sekolah = "SMK";
+
+let umur = 16;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="8">Tipe Data JavaScript</h2>
+                    <p>JavaScript memiliki beberapa tipe data dasar:</p>
+
+                        <ul>
+                            <li><b>String</b> : Teks</li>
+                            <li><b>Number</b> : Angka</li>
+                            <li><b>Boolean</b> : True atau False</li>
+                        </ul>
+
+                    <p>Contoh:</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Andi";
+
+let umur = 17;
+
+let aktif = true;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="9">Operator JavaScript</h2>
+                    <p>Operator digunakan untuk melakukan operasi data.</p>
+
+                    <p><b class="fs-4">A. Operator Matematika</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+let hasil = 10 + 5;
+
+console.log(hasil);
+                            </pre>
+                        </div>
+
+                    <p>Beberapa operator matematika:</p>
+
+                        <ul>
+                            <li><b>+</b> : Penjumlahan</li>
+                            <li><b>-</b> : Pengurangan</li>
+                            <li><b>*</b> : Perkalian</li>
+                            <li><b>/</b> : Pembagian</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="10">Komentar JavaScript</h2>
+                    <p>Komentar digunakan untuk memberi catatan pada kode.</p>
+
+                    <p><b class="fs-4">A. Komentar Satu Baris</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+// Ini komentar
+                            </pre>
+                        </div>
+
+                    <p><b class="fs-4">B. Komentar Banyak Baris</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+/*
+Ini komentar
+lebih dari satu baris
+*/
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="11">Input dari Pengguna</h2>
+                    <p>Fungsi <b>prompt()</b> digunakan untuk meminta input dari pengguna.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = prompt("Masukkan Nama");
+
+console.log(nama);
+                            </pre>
+                        </div>
+
+                    <p>Browser akan menampilkan kotak input.</p>
+
+                    <h2 class="isi-subbab" id="12">Menggabungkan Teks</h2>
+                    <p>Teks dapat digabung menggunakan operator <b>+</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+
+console.log("Halo " + nama);
+                            </pre>
+                        </div>
+
+                    <p>Hasilnya akan menjadi <b>Halo Budi</b>.</p>
+
+                    <h2 class="isi-subbab" id="13">Template Literal</h2>
+                    <p>Template literal digunakan untuk menggabungkan teks dengan lebih mudah.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+
+console.log(`Halo ${nama}`);
+                            </pre>
+                        </div>
+
+                    <p>Template literal menggunakan tanda backtick.</p>
+
+                    <h2 class="isi-subbab" id="14">Mengubah Isi HTML</h2>
+                    <p>JavaScript dapat digunakan untuk mengubah isi elemen HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("judul").innerHTML =
+"Belajar JavaScript";
+                            </pre>
+                        </div>
+
+                    <p>Isi elemen HTML akan berubah menggunakan JavaScript.</p>
+
+                    <h2 class="isi-subbab" id="15">Event JavaScript</h2>
+                    <p>Event digunakan untuk menjalankan kode saat terjadi aksi tertentu.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button onclick="alert('Halo')"&gt;
+    Klik
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Kode akan berjalan saat tombol diklik.</p>
+
+                    <h2 class="isi-subbab" id="16">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar JavaScript:</p>
+
+                        <ul>
+                            <li>Lupa tanda titik koma</li>
+                            <li>Salah menulis nama variabel</li>
+                            <li>Salah menggunakan huruf besar kecil</li>
+                            <li>Lupa menutup tanda kurung</li>
+                            <li>Salah menulis fungsi</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+Alert("Halo");
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+alert("Halo");
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="17">Contoh Website JavaScript Sederhana</h2>
+                    <p>Berikut contoh sederhana penggunaan JavaScript:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+    &lt;body&gt;
+
+        &lt;h1 id="judul"&gt;
+            Halo Dunia
+        &lt;/h1&gt;
+
+        &lt;button onclick="ubahText()"&gt;
+            Klik
+        &lt;/button&gt;
+
+        &lt;script&gt;
+
+            function ubahText(){
+
+                document.getElementById("judul")
+                .innerHTML = "Belajar JavaScript";
+
+            }
+
+        &lt;/script&gt;
+
+    &lt;/body&gt;
+
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="18">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami dasar JavaScript dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=SDROba_M42g" class="materi-link">
+                            <img src="https://img.youtube.com/vi/SDROba_M42g/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi dasar JavaScript di atas membantu kamu memahami cara membuat website menjadi lebih interaktif dan dinamis. Teruslah berlatih menulis kode JavaScript agar semakin terbiasa membuat fitur-fitur menarik pada website.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

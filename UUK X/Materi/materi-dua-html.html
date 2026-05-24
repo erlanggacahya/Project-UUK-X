@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html" class="leftbar-active">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Tag & Elemen HTML</h1>
+                    <p>Tag dan elemen HTML adalah bagian paling dasar dalam pembuatan website. Semua halaman web yang tampil di browser tersusun dari berbagai tag HTML yang saling membentuk struktur halaman. Dengan memahami tag dan elemen HTML, kamu akan lebih mudah membuat website sendiri.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Tag HTML?</h2>
+                    <p>Tag HTML adalah kode khusus yang digunakan untuk memberi tahu browser bagaimana suatu konten harus ditampilkan di halaman web.
+                        <br>
+                    Tag ditulis menggunakan tanda kurung siku <b>&lt; &gt;</b>. Sebagian besar tag memiliki pasangan yaitu tag pembuka dan tag penutup.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;p&gt;Halo Dunia&lt;/p&gt;
+                            </pre>
+                        </div>
+
+                    <p>Pada contoh di atas:
+                        <ul>
+                            <li><b>&lt;p&gt;</b> adalah tag pembuka</li>
+                            <li><b>Halo Dunia</b> adalah isi konten</li>
+                            <li><b>&lt;/p&gt;</b> adalah tag penutup</li>
+                        </ul>
+                    </p>
+
+                    <p>Browser akan membaca tag tersebut sebagai paragraf dan menampilkan teks di dalamnya sebagai tulisan biasa.</p>
+
+                    <h2 class="isi-subbab" id="2">Apa itu Elemen HTML?</h2>
+                    <p>Elemen HTML adalah keseluruhan bagian yang terdiri dari tag pembuka, isi konten, dan tag penutup.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;h1&gt;Belajar HTML&lt;/h1&gt;
+                            </pre>
+                        </div>
+
+                    <p>Contoh di atas disebut elemen heading karena terdiri dari:
+                        <ul>
+                            <li>Tag pembuka <b>&lt;h1&gt;</b></li>
+                            <li>Isi elemen yaitu <b>Belajar HTML</b></li>
+                            <li>Tag penutup <b>&lt;/h1&gt;</b></li>
+                        </ul>
+                    </p>
+
+                    <p>Jadi, tag hanyalah penandanya saja, sedangkan elemen adalah keseluruhan bagian lengkapnya.</p>
+
+                    <h2 class="isi-subbab" id="3">Struktur Dasar Tag HTML</h2>
+                    <p>Secara umum, struktur tag HTML ditulis seperti berikut:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;namatag&gt;Isi Konten&lt;/namatag&gt;
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:</p>
+
+                        <ul>
+                            <li><b>&lt;namatag&gt;</b> : Tag pembuka</li>
+                            <li><b>Isi Konten</b> : Isi elemen</li>
+                            <li><b>&lt;/namatag&gt;</b> : Tag penutup</li>
+                        </ul>
+
+                    <p>Tag penutup selalu diawali dengan tanda garis miring <b>/</b>.</p>
+
+                    <h2 class="isi-subbab" id="4">Fungsi Tag HTML</h2>
+                    <p>Tag HTML memiliki banyak fungsi dalam menyusun halaman website, di antaranya:</p>
+
+                        <ul>
+                            <li>Membuat struktur halaman website</li>
+                            <li>Menampilkan teks dan gambar</li>
+                            <li>Membuat link atau tautan</li>
+                            <li>Membuat tabel dan daftar</li>
+                            <li>Menghubungkan HTML dengan CSS dan JavaScript</li>
+                            <li>Membantu browser memahami isi halaman</li>
+                        </ul>
+
+                    <p>Tanpa tag HTML, browser tidak akan mengetahui bagaimana isi website harus ditampilkan.</p>
+
+                    <h2 class="isi-subbab" id="5">Macam-Macam Tag HTML Dasar</h2>
+                    <p>HTML memiliki banyak tag yang memiliki fungsi berbeda-beda. Berikut beberapa tag dasar yang paling sering digunakan:</p>
+
+                        <ul>
+                            <li><b>&lt;h1&gt; sampai &lt;h6&gt;</b> : Membuat heading atau judul</li>
+                            <li><b>&lt;p&gt;</b> : Membuat paragraf</li>
+                            <li><b>&lt;br&gt;</b> : Membuat pindah baris</li>
+                            <li><b>&lt;hr&gt;</b> : Membuat garis horizontal</li>
+                            <li><b>&lt;a&gt;</b> : Membuat link</li>
+                            <li><b>&lt;img&gt;</b> : Menampilkan gambar</li>
+                            <li><b>&lt;ul&gt;</b> : Membuat list tidak berurutan</li>
+                            <li><b>&lt;ol&gt;</b> : Membuat list berurutan</li>
+                            <li><b>&lt;li&gt;</b> : Isi dari list</li>
+                            <li><b>&lt;table&gt;</b> : Membuat tabel</li>
+                        </ul>
+
+                    <p>Setiap tag memiliki fungsi masing-masing dalam membentuk halaman website.</p>
+
+                    <h2 class="isi-subbab" id="6">Contoh Penggunaan Tag HTML</h2>
+                    <p>Berikut contoh penggunaan beberapa tag HTML:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;h1&gt;Website Saya&lt;/h1&gt;
+
+&lt;p&gt;Selamat datang di website saya&lt;/p&gt;
+
+&lt;a href=""&gt;Klik Disini&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Hasil dari kode di atas:</p>
+
+                        <ul>
+                            <li>Menampilkan judul besar</li>
+                            <li>Menampilkan paragraf</li>
+                            <li>Menampilkan link</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="7">Tag Berpasangan</h2>
+                    <p>Tag berpasangan adalah tag yang memiliki pembuka dan penutup.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;p&gt;Ini Paragraf&lt;/p&gt;
+
+&lt;h1&gt;Judul Website&lt;/h1&gt;
+                            </pre>
+                        </div>
+
+                    <p>Tag penutup digunakan untuk menandai akhir sebuah elemen.</p>
+
+                    <h2 class="isi-subbab" id="8">Tag Tunggal</h2>
+                    <p>Tag tunggal adalah tag yang tidak memiliki penutup.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;br&gt;
+&lt;hr&gt;
+&lt;img&gt;
+                            </pre>
+                        </div>
+
+                    <p>Tag tunggal biasanya digunakan untuk elemen tertentu seperti gambar, garis, atau pindah baris.</p>
+
+                    <h2 class="isi-subbab" id="9">Atribut pada Tag HTML</h2>
+                    <p>Atribut adalah informasi tambahan yang ditambahkan pada tag HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://google.com"&gt;Google&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Pada contoh di atas:
+                        <ul>
+                            <li><b>href</b> adalah atribut</li>
+                            <li>Atribut digunakan untuk menentukan tujuan link</li>
+                        </ul>
+                    </p>
+
+                    <p>Beberapa atribut HTML yang sering digunakan:</p>
+
+                        <ul>
+                            <li><b>href</b> : Tujuan link</li>
+                            <li><b>src</b> : Sumber gambar</li>
+                            <li><b>alt</b> : Teks alternatif gambar</li>
+                            <li><b>class</b> : Memberi nama class</li>
+                            <li><b>id</b> : Memberi identitas elemen</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="10">Nested Element</h2>
+                    <p>Nested element adalah elemen yang berada di dalam elemen lain.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;p&gt;
+    Saya sedang belajar
+    &lt;b&gt;HTML&lt;/b&gt;
+&lt;/p&gt;
+                            </pre>
+                        </div>
+
+                    <p>Pada contoh di atas, tag <b>&lt;b&gt;</b> berada di dalam tag <b>&lt;p&gt;</b>.</p>
+
+                    <h2 class="isi-subbab" id="11">Kesalahan Umum Saat Menulis Tag</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan pemula:</p>
+
+                        <ul>
+                            <li>Lupa menutup tag</li>
+                            <li>Salah menulis nama tag</li>
+                            <li>Tag pembuka dan penutup tidak cocok</li>
+                            <li>Salah menempatkan atribut</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;p&gt;Halo Dunia
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;p&gt;Halo Dunia&lt;/p&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="12">Website Sederhana dengan Tag HTML</h2>
+                    <p>Contoh penggunaan tag HTML dalam halaman sederhana:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;title&gt;Belajar HTML&lt;/title&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+        &lt;h1&gt;Halo Semua&lt;/h1&gt;
+
+        &lt;p&gt;Saya sedang belajar HTML&lt;/p&gt;
+
+        &lt;a href=""&gt;Klik Disini&lt;/a&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <p>Kode di atas sudah membentuk sebuah halaman web sederhana yang memiliki judul, paragraf, dan link.</p>
+
+                    <h2 class="isi-subbab" id="13">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami materi tag dan elemen HTML dengan lebih baik, kamu dapat menonton video penjelasan berikut. Video ini menggunakan bahasa Indonesia dan cocok untuk pemula yang baru belajar HTML.</p>
+
+                        <a href="https://www.youtube.com/watch?v=NBZ9Ro6UKV8" class="materi-link">
+                            <img src="https://img.youtube.com/vi/NBZ9Ro6UKV8/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi di atas membantu kamu memahami tag dan elemen HTML dengan lebih baik. Jangan lupa untuk terus berlatih menulis kode HTML agar semakin terbiasa dan mudah memahami materi berikutnya.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

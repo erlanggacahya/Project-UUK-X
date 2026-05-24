@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html" class="leftbar-active">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Responsive Bootstrap</h1>
+                    <p>Bootstrap memiliki sistem responsive yang membantu website menyesuaikan tampilan pada berbagai ukuran layar seperti laptop, tablet, dan smartphone. Dengan fitur responsive Bootstrap, website akan tetap terlihat rapi dan nyaman digunakan di semua perangkat.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Responsive Bootstrap?</h2>
+                    <p>Responsive Bootstrap adalah fitur Bootstrap yang membuat tampilan website dapat menyesuaikan ukuran layar secara otomatis.
+                        <br>
+                    Bootstrap menggunakan grid system, flexbox, dan utility class untuk membantu membuat layout responsive.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Responsive Bootstrap</h2>
+                    <p>Responsive Bootstrap memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Membuat website mobile friendly</li>
+                            <li>Membuat layout menyesuaikan layar</li>
+                            <li>Meningkatkan pengalaman pengguna</li>
+                            <li>Membuat tampilan lebih modern</li>
+                            <li>Mengurangi CSS responsive manual</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Ukuran Layar Bootstrap</h2>
+                    <p>Bootstrap memiliki beberapa ukuran layar atau breakpoint:</p>
+
+                        <ul>
+                            <li><b>sm</b> : Small</li>
+                            <li><b>md</b> : Medium</li>
+                            <li><b>lg</b> : Large</li>
+                            <li><b>xl</b> : Extra Large</li>
+                            <li><b>xxl</b> : Extra Extra Large</li>
+                        </ul>
+
+                    <p>Breakpoint digunakan untuk mengatur tampilan berdasarkan ukuran layar.</p>
+
+                    <h2 class="isi-subbab" id="4">Responsive Grid Bootstrap</h2>
+                    <p>Bootstrap menggunakan grid system responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="col-md-6"&gt;
+    Content
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>md</b> : Ukuran layar medium</li>
+                            <li><b>6</b> : Lebar 6 kolom dari total 12 kolom</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="5">Menggunakan Banyak Breakpoint</h2>
+                    <p>Satu elemen dapat memiliki ukuran berbeda pada tiap layar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="col-12 col-md-6 col-lg-4"&gt;
+    Content
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>col-12</b> : Full width pada mobile</li>
+                            <li><b>col-md-6</b> : Setengah layar pada tablet</li>
+                            <li><b>col-lg-4</b> : Sepertiga layar pada desktop</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="6">Responsive Container</h2>
+                    <p>Bootstrap menyediakan container responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="container"&gt;
+
+    Content
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Container otomatis menyesuaikan ukuran layar.</p>
+
+                    <h2 class="isi-subbab" id="7">Container Fluid</h2>
+                    <p>Container fluid digunakan agar elemen memenuhi seluruh layar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="container-fluid"&gt;
+
+    Content
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Container fluid cocok digunakan untuk banner dan hero section.</p>
+
+                    <h2 class="isi-subbab" id="8">Responsive Image Bootstrap</h2>
+                    <p>Bootstrap menyediakan class untuk membuat gambar responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img
+src="gambar.jpg"
+class="img-fluid"
+alt=""
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Class <b>img-fluid</b> membuat gambar mengikuti ukuran layar.</p>
+
+                    <h2 class="isi-subbab" id="9">Responsive Navbar</h2>
+                    <p>Navbar Bootstrap dapat berubah menjadi menu hamburger pada layar kecil.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;nav class="navbar navbar-expand-lg"&gt;
+
+    Content
+
+&lt;/nav&gt;
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>navbar-expand-lg</b> : Navbar akan collapse pada layar kecil</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="10">Responsive Flexbox Bootstrap</h2>
+                    <p>Bootstrap menyediakan flexbox responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="d-flex flex-column flex-md-row"&gt;
+
+    Content
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Layout akan vertikal pada mobile dan horizontal pada layar medium ke atas.</p>
+
+                    <h2 class="isi-subbab" id="11">Responsive Text Alignment</h2>
+                    <p>Bootstrap menyediakan text alignment responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;h1 class="text-center text-md-start"&gt;
+    Judul
+&lt;/h1&gt;
+                            </pre>
+                        </div>
+
+                    <p>Teks akan berada di tengah pada mobile dan rata kiri pada desktop.</p>
+
+                    <h2 class="isi-subbab" id="12">Responsive Display</h2>
+                    <p>Bootstrap menyediakan utility class untuk menampilkan atau menyembunyikan elemen berdasarkan ukuran layar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="d-none d-md-block"&gt;
+
+    Desktop Only
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Elemen hanya tampil pada layar medium ke atas.</p>
+
+                    <h2 class="isi-subbab" id="13">Responsive Margin dan Padding</h2>
+                    <p>Margin dan padding Bootstrap dapat dibuat responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="p-2 p-md-5"&gt;
+
+    Content
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Padding kecil pada mobile dan lebih besar pada desktop.</p>
+
+                    <h2 class="isi-subbab" id="14">Responsive Card Layout</h2>
+                    <p>Grid responsive sering digunakan untuk membuat layout card.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="row"&gt;
+
+    &lt;div class="col-md-4"&gt;
+
+        &lt;div class="card p-3"&gt;
+
+            Card
+
+        &lt;/div&gt;
+
+    &lt;/div&gt;
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Card akan menyesuaikan posisi berdasarkan ukuran layar.</p>
+
+                    <h2 class="isi-subbab" id="15">Responsive Button</h2>
+                    <p>Button Bootstrap dapat dibuat full width pada mobile.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button
+class="btn btn-primary w-100 w-md-auto"
+&gt;
+    Tombol
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Button memenuhi layar pada mobile dan normal pada desktop.</p>
+
+                    <h2 class="isi-subbab" id="16">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar responsive Bootstrap:</p>
+
+                        <ul>
+                            <li>Tidak menggunakan grid responsive</li>
+                            <li>Lupa menggunakan container</li>
+                            <li>Tampilan mobile tidak diperiksa</li>
+                            <li>Salah menggunakan breakpoint</li>
+                            <li>Ukuran elemen terlalu besar</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="col-6"&gt;
+    Content
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Layout mungkin tidak cocok pada semua layar.</p>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="col-12 col-md-6"&gt;
+    Content
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="17">Contoh Website Responsive Bootstrap</h2>
+                    <p>Berikut contoh sederhana penggunaan responsive Bootstrap:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+    &lt;head&gt;
+
+        &lt;link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        &gt;
+
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;div class="container mt-5"&gt;
+
+            &lt;div class="row g-3"&gt;
+
+                &lt;div class="col-12 col-md-4"&gt;
+
+                    &lt;div class="card p-3"&gt;
+                        Card 1
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+                &lt;div class="col-12 col-md-4"&gt;
+
+                    &lt;div class="card p-3"&gt;
+                        Card 2
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+                &lt;div class="col-12 col-md-4"&gt;
+
+                    &lt;div class="card p-3"&gt;
+                        Card 3
+                    &lt;/div&gt;
+
+                &lt;/div&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/body&gt;
+
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="18">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami responsive Bootstrap dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=eow125xV5-c" class="materi-link">
+                            <img src="https://img.youtube.com/vi/eow125xV5-c/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi responsive Bootstrap di atas membantu kamu memahami cara membuat website yang mobile friendly dan responsive menggunakan Bootstrap. Teruslah berlatih agar semakin terbiasa membuat tampilan website modern yang nyaman digunakan di semua perangkat.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html" class="leftbar-active">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Link, Gambar & Multimedia HTML</h1>
+                    <p>Dalam HTML, link, gambar, dan multimedia digunakan untuk membuat website menjadi lebih interaktif dan menarik. Dengan fitur ini, website dapat berpindah halaman, menampilkan gambar, memutar audio, hingga menampilkan video.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Link HTML?</h2>
+                    <p>Link atau hyperlink adalah elemen HTML yang digunakan untuk berpindah dari satu halaman ke halaman lain.
+                        <br>
+                    Link dibuat menggunakan tag <b>&lt;a&gt;</b> yang berasal dari kata anchor.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://google.com"&gt;
+    Kunjungi Google
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Pada contoh di atas:
+                        <ul>
+                            <li><b>&lt;a&gt;</b> digunakan untuk membuat link</li>
+                            <li><b>href</b> digunakan untuk menentukan tujuan link</li>
+                            <li>Teks "Kunjungi Google" adalah tulisan yang tampil</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Link HTML</h2>
+                    <p>Link HTML memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Berpindah ke halaman lain</li>
+                            <li>Membuka website tertentu</li>
+                            <li>Menghubungkan antar file HTML</li>
+                            <li>Membuat navigasi website</li>
+                            <li>Mengarahkan ke bagian tertentu pada halaman</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Macam-Macam Link</h2>
+                    <p><b class="fs-4">A. Link Eksternal</b>
+                        <br>
+                    Link eksternal digunakan untuk membuka website lain.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://youtube.com"&gt;
+    YouTube
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p><b class="fs-4">B. Link Internal</b>
+                        <br>
+                    Link internal digunakan untuk berpindah ke file HTML lain dalam satu project.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="about.html"&gt;
+    Halaman About
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p><b class="fs-4">C. Link dalam Halaman</b>
+                        <br>
+                    Link juga dapat digunakan untuk menuju bagian tertentu pada halaman.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="#kontak"&gt;
+    Menuju Kontak
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="4">Atribut Target pada Link</h2>
+                    <p>Atribut <b>target</b> digunakan untuk menentukan bagaimana link dibuka.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://google.com" target="_blank"&gt;
+    Google
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Nilai <b>_blank</b> membuat link terbuka di tab baru browser.</p>
+
+                    <h2 class="isi-subbab" id="5">Apa itu Gambar HTML?</h2>
+                    <p>HTML menyediakan tag khusus untuk menampilkan gambar pada halaman website, yaitu tag <b>&lt;img&gt;</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img src="gambar.jpg"&gt;
+                            </pre>
+                        </div>
+
+                    <p>Tag gambar termasuk tag tunggal sehingga tidak memiliki penutup.</p>
+
+                    <h2 class="isi-subbab" id="6">Atribut pada Tag Gambar</h2>
+                    <p>Tag gambar memiliki beberapa atribut penting:</p>
+
+                        <ul>
+                            <li><b>src</b> : Menentukan sumber gambar</li>
+                            <li><b>alt</b> : Teks alternatif gambar</li>
+                            <li><b>width</b> : Mengatur lebar gambar</li>
+                            <li><b>height</b> : Mengatur tinggi gambar</li>
+                        </ul>
+
+                    <p>Contoh penggunaan atribut gambar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img 
+    src="foto.jpg"
+    alt="Foto Saya"
+    width="200"
+&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="7">Menggunakan Gambar dari Internet</h2>
+                    <p>Selain menggunakan gambar dari folder project, HTML juga dapat menampilkan gambar dari internet menggunakan URL.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img src="https://website.com/gambar.jpg"&gt;
+                            </pre>
+                        </div>
+
+                    <p>Browser akan mengambil gambar langsung dari alamat tersebut.</p>
+
+                    <h2 class="isi-subbab" id="8">Apa itu Multimedia HTML?</h2>
+                    <p>Multimedia adalah media seperti audio dan video yang dapat ditampilkan di halaman website.</p>
+
+                    <p>HTML menyediakan tag khusus untuk menampilkan multimedia tanpa bantuan aplikasi tambahan.</p>
+
+                    <h2 class="isi-subbab" id="9">Menampilkan Audio</h2>
+                    <p>Tag <b>&lt;audio&gt;</b> digunakan untuk memutar suara atau musik.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;audio controls&gt;
+    &lt;source src="musik.mp3"&gt;
+&lt;/audio&gt;
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>audio</b> : Elemen audio</li>
+                            <li><b>controls</b> : Menampilkan tombol play dan pause</li>
+                            <li><b>source</b> : Menentukan file audio</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="10">Menampilkan Video</h2>
+                    <p>Tag <b>&lt;video&gt;</b> digunakan untuk menampilkan video pada website.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;video width="300" controls&gt;
+    &lt;source src="video.mp4"&gt;
+&lt;/video&gt;
+                            </pre>
+                        </div>
+
+                    <p>Tag video dapat memutar video langsung di browser.</p>
+
+                    <h2 class="isi-subbab" id="11">Menambahkan Video YouTube</h2>
+                    <p>YouTube menyediakan fitur embed agar video dapat ditampilkan langsung di website.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;iframe 
+    width="400"
+    height="250"
+    src="https://www.youtube.com/embed/VIDEO_ID"&gt;
+&lt;/iframe&gt;
+                            </pre>
+                        </div>
+
+                    <p>Tag <b>&lt;iframe&gt;</b> digunakan untuk menampilkan halaman atau video dari website lain.</p>
+
+                    <h2 class="isi-subbab" id="12">Perbedaan Audio, Video, dan Iframe</h2>
+                    <p>Berikut perbedaan fungsi masing-masing elemen:</p>
+
+                        <ul>
+                            <li><b>&lt;audio&gt;</b> : Untuk memutar suara</li>
+                            <li><b>&lt;video&gt;</b> : Untuk memutar video</li>
+                            <li><b>&lt;iframe&gt;</b> : Untuk menampilkan konten dari website lain</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="13">Contoh Website Link, Gambar & Multimedia</h2>
+                    <p>Berikut contoh penggunaan link, gambar, audio, dan video dalam satu halaman:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;title&gt;Multimedia HTML&lt;/title&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;h1&gt;Belajar HTML&lt;/h1&gt;
+
+        &lt;a href="https://youtube.com"&gt;
+            Buka YouTube
+        &lt;/a&gt;
+
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;img src="foto.jpg" width="200"&gt;
+
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;audio controls&gt;
+            &lt;source src="musik.mp3"&gt;
+        &lt;/audio&gt;
+
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;video width="300" controls&gt;
+            &lt;source src="video.mp4"&gt;
+        &lt;/video&gt;
+
+    &lt;/body&gt;
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="14">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering terjadi saat menggunakan link dan multimedia:</p>
+
+                        <ul>
+                            <li>Salah menulis nama file gambar</li>
+                            <li>File gambar atau video tidak berada di folder project</li>
+                            <li>Lupa menambahkan atribut <b>controls</b></li>
+                            <li>Salah menulis alamat URL</li>
+                            <li>Ukuran gambar terlalu besar</li>
+                        </ul>
+
+                    <p>Pastikan nama file dan lokasi file sudah benar agar multimedia dapat tampil dengan baik.</p>
+
+                    <h2 class="isi-subbab" id="15">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami materi link, gambar, dan multimedia HTML dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=QIlBOI-hTuA" class="materi-link">
+                            <img src="https://img.youtube.com/vi/QIlBOI-hTuA/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi di atas membantu kamu memahami cara membuat link, menampilkan gambar, serta menggunakan multimedia di HTML. Teruslah mencoba berbagai contoh agar semakin terbiasa membuat website yang menarik dan interaktif.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

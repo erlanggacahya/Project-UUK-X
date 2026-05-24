@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html" class="leftbar-active">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Komponen Bootstrap</h1>
+                    <p>Bootstrap menyediakan banyak komponen siap pakai yang dapat digunakan untuk mempercepat pembuatan website. Komponen Bootstrap memiliki desain modern, responsive, dan mudah digunakan hanya dengan menambahkan class tertentu.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Komponen Bootstrap?</h2>
+                    <p>Komponen Bootstrap adalah elemen siap pakai yang dibuat menggunakan kombinasi HTML, CSS, dan JavaScript.
+                        <br>
+                    Dengan komponen Bootstrap, tampilan website dapat dibuat lebih cepat tanpa harus menulis banyak CSS sendiri.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Komponen Bootstrap</h2>
+                    <p>Komponen Bootstrap memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Mempercepat pembuatan website</li>
+                            <li>Membuat tampilan lebih modern</li>
+                            <li>Mengurangi penulisan CSS manual</li>
+                            <li>Membantu membuat website responsive</li>
+                            <li>Menyediakan desain yang konsisten</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Button Bootstrap</h2>
+                    <p>Button digunakan untuk membuat tombol dengan tampilan modern.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button class="btn btn-primary"&gt;
+    Tombol Biru
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Beberapa class button Bootstrap:</p>
+
+                        <ul>
+                            <li><b>btn-primary</b> : Biru</li>
+                            <li><b>btn-success</b> : Hijau</li>
+                            <li><b>btn-danger</b> : Merah</li>
+                            <li><b>btn-warning</b> : Kuning</li>
+                            <li><b>btn-dark</b> : Hitam</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="4">Card Bootstrap</h2>
+                    <p>Card digunakan untuk membuat kotak content yang rapi.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="card p-3"&gt;
+
+    &lt;h3&gt;Judul Card&lt;/h3&gt;
+
+    &lt;p&gt;Isi Card&lt;/p&gt;
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Card sering digunakan untuk produk, artikel, profile, dan dashboard.</p>
+
+                    <h2 class="isi-subbab" id="5">Navbar Bootstrap</h2>
+                    <p>Navbar digunakan untuk membuat menu navigasi website.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;nav class="navbar navbar-dark bg-dark"&gt;
+
+    &lt;div class="container"&gt;
+
+        &lt;a class="navbar-brand" href="#"&gt;
+            My Website
+        &lt;/a&gt;
+
+    &lt;/div&gt;
+
+&lt;/nav&gt;
+                            </pre>
+                        </div>
+
+                    <p>Navbar Bootstrap otomatis responsive dan memiliki tampilan modern.</p>
+
+                    <h2 class="isi-subbab" id="6">Alert Bootstrap</h2>
+                    <p>Alert digunakan untuk menampilkan pesan informasi kepada pengguna.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="alert alert-success"&gt;
+    Login Berhasil
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Beberapa jenis alert:</p>
+
+                        <ul>
+                            <li><b>alert-success</b> : Berhasil</li>
+                            <li><b>alert-danger</b> : Error</li>
+                            <li><b>alert-warning</b> : Peringatan</li>
+                            <li><b>alert-info</b> : Informasi</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="7">Badge Bootstrap</h2>
+                    <p>Badge digunakan untuk membuat label kecil.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;span class="badge bg-primary"&gt;
+    Baru
+&lt;/span&gt;
+                            </pre>
+                        </div>
+
+                    <p>Badge sering digunakan untuk notifikasi atau status.</p>
+
+                    <h2 class="isi-subbab" id="8">Modal Bootstrap</h2>
+                    <p>Modal digunakan untuk membuat popup atau jendela dialog.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button
+class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#exampleModal"
+&gt;
+    Buka Modal
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Modal biasanya digunakan untuk form login, konfirmasi, atau informasi tambahan.</p>
+
+                    <h2 class="isi-subbab" id="9">Form Bootstrap</h2>
+                    <p>Bootstrap menyediakan style form yang lebih modern dan rapi.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;input
+type="text"
+class="form-control"
+placeholder="Masukkan Nama"
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Class <b>form-control</b> membuat input lebih responsive dan menarik.</p>
+
+                    <h2 class="isi-subbab" id="10">Table Bootstrap</h2>
+                    <p>Bootstrap menyediakan class untuk mempercantik tabel.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;table class="table"&gt;
+
+    &lt;tr&gt;
+        &lt;th&gt;Nama&lt;/th&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;td&gt;Budi&lt;/td&gt;
+    &lt;/tr&gt;
+
+&lt;/table&gt;
+                            </pre>
+                        </div>
+
+                    <p>Tabel akan tampil lebih rapi dan modern.</p>
+
+                    <h2 class="isi-subbab" id="11">Image Bootstrap</h2>
+                    <p>Bootstrap menyediakan class untuk mengatur gambar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img
+src="gambar.jpg"
+class="img-fluid"
+alt=""
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Class <b>img-fluid</b> membuat gambar responsive.</p>
+
+                    <h2 class="isi-subbab" id="12">Carousel Bootstrap</h2>
+                    <p>Carousel digunakan untuk membuat slideshow gambar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="carousel slide"&gt;
+
+    Content
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Carousel sering digunakan pada banner website.</p>
+
+                    <h2 class="isi-subbab" id="13">Accordion Bootstrap</h2>
+                    <p>Accordion digunakan untuk membuat content yang dapat dibuka dan ditutup.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="accordion"&gt;
+
+    Content
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Accordion cocok digunakan untuk FAQ.</p>
+
+                    <h2 class="isi-subbab" id="14">Spinner Bootstrap</h2>
+                    <p>Spinner digunakan untuk menampilkan loading animation.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="spinner-border"&gt;&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Spinner biasanya digunakan saat proses loading data.</p>
+
+                    <h2 class="isi-subbab" id="15">Progress Bar Bootstrap</h2>
+                    <p>Progress bar digunakan untuk menunjukkan proses atau persentase.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="progress"&gt;
+
+    &lt;div
+    class="progress-bar"
+    style="width: 70%;"
+    &gt;
+        70%
+    &lt;/div&gt;
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Progress bar sering digunakan pada upload file atau loading.</p>
+
+                    <h2 class="isi-subbab" id="16">Dropdown Bootstrap</h2>
+                    <p>Dropdown digunakan untuk membuat menu pilihan.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="dropdown"&gt;
+
+    &lt;button
+    class="btn btn-primary dropdown-toggle"
+    data-bs-toggle="dropdown"
+    &gt;
+        Menu
+    &lt;/button&gt;
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <p>Dropdown membuat tampilan menu lebih rapi.</p>
+
+                    <h2 class="isi-subbab" id="17">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat menggunakan komponen Bootstrap:</p>
+
+                        <ul>
+                            <li>Lupa menambahkan CDN Bootstrap</li>
+                            <li>Salah menulis nama class</li>
+                            <li>Lupa menambahkan class utama komponen</li>
+                            <li>Tidak menambahkan JavaScript Bootstrap</li>
+                            <li>Struktur HTML komponen salah</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button class="btn-primary"&gt;
+    Tombol
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button class="btn btn-primary"&gt;
+    Tombol
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="18">Contoh Website dengan Komponen Bootstrap</h2>
+                    <p>Berikut contoh sederhana penggunaan beberapa komponen Bootstrap:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+    &lt;head&gt;
+
+        &lt;link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        &gt;
+
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;div class="container mt-5"&gt;
+
+            &lt;div class="alert alert-success"&gt;
+                Login Berhasil
+            &lt;/div&gt;
+
+            &lt;div class="card p-3 mt-3"&gt;
+
+                &lt;h3&gt;Belajar Bootstrap&lt;/h3&gt;
+
+                &lt;button class="btn btn-primary"&gt;
+                    Mulai
+                &lt;/button&gt;
+
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/body&gt;
+
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="19">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami komponen Bootstrap dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=Jyvffr3aCp0" class="materi-link">
+                            <img src="https://img.youtube.com/vi/Jyvffr3aCp0/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi komponen Bootstrap di atas membantu kamu memahami cara menggunakan berbagai elemen siap pakai untuk membuat website modern dengan lebih cepat dan mudah. Teruslah berlatih menggunakan komponen Bootstrap agar semakin terbiasa membuat tampilan website yang menarik dan responsive.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

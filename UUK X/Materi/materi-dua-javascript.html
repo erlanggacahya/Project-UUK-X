@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html" class="leftbar-active">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Variabel & Tipe Data JavaScript</h1>
+                    <p>Variabel dan tipe data adalah dasar penting dalam JavaScript. Variabel digunakan untuk menyimpan data, sedangkan tipe data digunakan untuk menentukan jenis data yang disimpan seperti teks, angka, atau boolean.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Variabel?</h2>
+                    <p>Variabel adalah tempat untuk menyimpan data di dalam program.
+                        <br>
+                    Data yang disimpan pada variabel dapat digunakan kembali dan diubah sesuai kebutuhan.</p>
+
+                    <p>Variabel di JavaScript dapat menyimpan teks, angka, boolean, dan berbagai jenis data lainnya.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Variabel</h2>
+                    <p>Variabel memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Menyimpan data</li>
+                            <li>Mengolah data</li>
+                            <li>Mempermudah penulisan program</li>
+                            <li>Menghindari penulisan data berulang</li>
+                            <li>Membantu membuat program lebih dinamis</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Cara Membuat Variabel</h2>
+                    <p>Variabel dapat dibuat menggunakan <b>let</b>, <b>const</b>, atau <b>var</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:
+                        <ul>
+                            <li><b>let</b> : Membuat variabel</li>
+                            <li><b>nama</b> : Nama variabel</li>
+                            <li><b>"Budi"</b> : Nilai variabel</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="4">Menggunakan let</h2>
+                    <p><b>let</b> digunakan untuk membuat variabel yang nilainya dapat diubah.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let umur = 16;
+
+umur = 17;
+
+console.log(umur);
+                            </pre>
+                        </div>
+
+                    <p>Nilai variabel umur berubah dari 16 menjadi 17.</p>
+
+                    <h2 class="isi-subbab" id="5">Menggunakan const</h2>
+                    <p><b>const</b> digunakan untuk membuat variabel tetap.</p>
+
+                        <div class="materi-card">
+                            <pre>
+const sekolah = "SMK";
+                            </pre>
+                        </div>
+
+                    <p>Nilai variabel const tidak dapat diubah lagi.</p>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+const sekolah = "SMK";
+
+sekolah = "SMA";
+                            </pre>
+                        </div>
+
+                    <p>Kode di atas akan menghasilkan error.</p>
+
+                    <h2 class="isi-subbab" id="6">Menggunakan var</h2>
+                    <p><b>var</b> adalah cara lama membuat variabel pada JavaScript.</p>
+
+                        <div class="materi-card">
+                            <pre>
+var nama = "Andi";
+                            </pre>
+                        </div>
+
+                    <p>Saat ini lebih disarankan menggunakan <b>let</b> dan <b>const</b>.</p>
+
+                    <h2 class="isi-subbab" id="7">Aturan Penamaan Variabel</h2>
+                    <p>Beberapa aturan penamaan variabel:</p>
+
+                        <ul>
+                            <li>Tidak boleh menggunakan spasi</li>
+                            <li>Tidak boleh diawali angka</li>
+                            <li>Bersifat case sensitive</li>
+                            <li>Boleh menggunakan underscore</li>
+                        </ul>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+let namaLengkap;
+
+let umur_siswa;
+                            </pre>
+                        </div>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama lengkap;
+
+let 1umur;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="8">Apa itu Tipe Data?</h2>
+                    <p>Tipe data adalah jenis nilai yang disimpan di dalam variabel.</p>
+
+                    <p>JavaScript memiliki beberapa tipe data dasar yang sering digunakan.</p>
+
+                    <h2 class="isi-subbab" id="9">String</h2>
+                    <p>String adalah tipe data untuk teks.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+                            </pre>
+                        </div>
+
+                    <p>String ditulis menggunakan tanda petik satu atau dua.</p>
+
+                    <h2 class="isi-subbab" id="10">Number</h2>
+                    <p>Number digunakan untuk menyimpan angka.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let umur = 17;
+
+let tinggi = 165.5;
+                            </pre>
+                        </div>
+
+                    <p>Number dapat berupa bilangan bulat maupun desimal.</p>
+
+                    <h2 class="isi-subbab" id="11">Boolean</h2>
+                    <p>Boolean digunakan untuk menyimpan nilai benar atau salah.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let aktif = true;
+
+let login = false;
+                            </pre>
+                        </div>
+
+                    <p>Boolean hanya memiliki dua nilai yaitu <b>true</b> dan <b>false</b>.</p>
+
+                    <h2 class="isi-subbab" id="12">Null</h2>
+                    <p><b>null</b> digunakan untuk menunjukkan bahwa variabel kosong.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let data = null;
+                            </pre>
+                        </div>
+
+                    <p>Null berarti variabel sengaja tidak memiliki nilai.</p>
+
+                    <h2 class="isi-subbab" id="13">Undefined</h2>
+                    <p><b>undefined</b> muncul ketika variabel belum memiliki nilai.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama;
+
+console.log(nama);
+                            </pre>
+                        </div>
+
+                    <p>Hasilnya akan menjadi undefined.</p>
+
+                    <h2 class="isi-subbab" id="14">Array</h2>
+                    <p>Array digunakan untuk menyimpan banyak data dalam satu variabel.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let buah = ["Apel", "Mangga", "Jeruk"];
+                            </pre>
+                        </div>
+
+                    <p>Data array ditulis menggunakan tanda kurung siku.</p>
+
+                    <h2 class="isi-subbab" id="15">Object</h2>
+                    <p>Object digunakan untuk menyimpan data dengan pasangan key dan value.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let siswa = {
+
+    nama: "Budi",
+
+    umur: 16
+
+};
+                            </pre>
+                        </div>
+
+                    <p>Object sering digunakan untuk menyimpan data yang lebih kompleks.</p>
+
+                    <h2 class="isi-subbab" id="16">Mengecek Tipe Data</h2>
+                    <p>JavaScript menyediakan fungsi <b>typeof</b> untuk mengecek tipe data.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Andi";
+
+console.log(typeof nama);
+                            </pre>
+                        </div>
+
+                    <p>Hasilnya akan menjadi string.</p>
+
+                    <h2 class="isi-subbab" id="17">Menggabungkan Variabel</h2>
+                    <p>Variabel dapat digabung menggunakan operator <b>+</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let namaDepan = "Budi";
+
+let namaBelakang = "Saputra";
+
+console.log(namaDepan + " " + namaBelakang);
+                            </pre>
+                        </div>
+
+                    <p>Hasilnya menjadi <b>Budi Saputra</b>.</p>
+
+                    <h2 class="isi-subbab" id="18">Template Literal</h2>
+                    <p>Template literal mempermudah penggunaan variabel di dalam teks.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+
+console.log(`Halo ${nama}`);
+                            </pre>
+                        </div>
+
+                    <p>Template literal menggunakan tanda backtick.</p>
+
+                    <h2 class="isi-subbab" id="19">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar variabel dan tipe data:</p>
+
+                        <ul>
+                            <li>Salah menulis nama variabel</li>
+                            <li>Mengubah nilai const</li>
+                            <li>Lupa tanda petik pada string</li>
+                            <li>Salah menggunakan huruf besar kecil</li>
+                            <li>Tidak memahami tipe data</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = Budi;
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama = "Budi";
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="20">Contoh Program Variabel & Tipe Data</h2>
+                    <p>Berikut contoh sederhana penggunaan variabel dan tipe data:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;script&gt;
+
+    let nama = "Andi";
+
+    let umur = 16;
+
+    let aktif = true;
+
+    console.log(nama);
+
+    console.log(umur);
+
+    console.log(aktif);
+
+&lt;/script&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="21">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami variabel dan tipe data JavaScript dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=nbX0MIV7-Ek" class="materi-link">
+                            <img src="https://img.youtube.com/vi/nbX0MIV7-Ek/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi variabel dan tipe data JavaScript di atas membantu kamu memahami dasar penyimpanan data dalam pemrograman. Teruslah berlatih menggunakan variabel dan berbagai tipe data agar semakin terbiasa membuat program JavaScript yang lebih kompleks.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html" class="leftbar-active">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Attribute HTML</h1>
+                    <p>Attribute HTML adalah informasi tambahan yang diberikan pada sebuah tag HTML. Attribute digunakan untuk mengatur atau menambahkan fungsi tertentu pada elemen HTML agar bekerja sesuai kebutuhan.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Attribute HTML?</h2>
+                    <p>Attribute adalah properti tambahan yang ditulis di dalam tag pembuka HTML.
+                        <br>
+                    Attribute biasanya digunakan untuk memberikan informasi tambahan kepada browser.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://google.com"&gt;
+    Google
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Pada contoh di atas:
+                        <ul>
+                            <li><b>href</b> adalah attribute</li>
+                            <li><b>https://google.com</b> adalah value atau nilai attribute</li>
+                        </ul>
+                    </p>
+
+                    <p>Attribute selalu ditulis di dalam tag pembuka.</p>
+
+                    <h2 class="isi-subbab" id="2">Struktur Attribute HTML</h2>
+                    <p>Penulisan attribute HTML memiliki struktur seperti berikut:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;namatag namaattribute="value"&gt;
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:</p>
+
+                        <ul>
+                            <li><b>namatag</b> : Nama tag HTML</li>
+                            <li><b>namaattribute</b> : Nama attribute</li>
+                            <li><b>value</b> : Nilai dari attribute</li>
+                        </ul>
+
+                    <p>Value biasanya ditulis di dalam tanda kutip.</p>
+
+                    <h2 class="isi-subbab" id="3">Fungsi Attribute HTML</h2>
+                    <p>Attribute HTML memiliki banyak fungsi penting, di antaranya:</p>
+
+                        <ul>
+                            <li>Memberikan informasi tambahan pada elemen</li>
+                            <li>Mengatur tampilan atau perilaku elemen</li>
+                            <li>Menghubungkan file atau halaman lain</li>
+                            <li>Membantu CSS dan JavaScript mengenali elemen</li>
+                            <li>Mengatur ukuran, warna, dan sumber file</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="4">Attribute href</h2>
+                    <p>Attribute <b>href</b> digunakan untuk menentukan tujuan link pada tag <b>&lt;a&gt;</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://youtube.com"&gt;
+    YouTube
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Ketika link diklik, browser akan membuka alamat yang terdapat pada href.</p>
+
+                    <h2 class="isi-subbab" id="5">Attribute src</h2>
+                    <p>Attribute <b>src</b> digunakan untuk menentukan sumber file seperti gambar, audio, atau video.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img src="foto.jpg"&gt;
+                            </pre>
+                        </div>
+
+                    <p>Browser akan mengambil file dari lokasi yang ditentukan pada src.</p>
+
+                    <h2 class="isi-subbab" id="6">Attribute alt</h2>
+                    <p>Attribute <b>alt</b> digunakan untuk memberikan teks alternatif pada gambar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img src="kucing.jpg" alt="Foto Kucing"&gt;
+                            </pre>
+                        </div>
+
+                    <p>Teks alt akan muncul jika gambar gagal dimuat.</p>
+
+                    <h2 class="isi-subbab" id="7">Attribute width dan height</h2>
+                    <p>Attribute <b>width</b> dan <b>height</b> digunakan untuk mengatur ukuran elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img 
+    src="foto.jpg"
+    width="200"
+    height="150"
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Width mengatur lebar, sedangkan height mengatur tinggi.</p>
+
+                    <h2 class="isi-subbab" id="8">Attribute target</h2>
+                    <p>Attribute <b>target</b> digunakan untuk menentukan bagaimana link dibuka.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;a href="https://google.com" target="_blank"&gt;
+    Google
+&lt;/a&gt;
+                            </pre>
+                        </div>
+
+                    <p>Nilai <b>_blank</b> membuat link terbuka di tab baru.</p>
+
+                    <h2 class="isi-subbab" id="9">Attribute class</h2>
+                    <p>Attribute <b>class</b> digunakan untuk memberi nama class pada elemen HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;p class="judul"&gt;
+    Belajar HTML
+&lt;/p&gt;
+                            </pre>
+                        </div>
+
+                    <p>Class biasanya digunakan pada CSS untuk mengatur tampilan elemen.</p>
+
+                    <h2 class="isi-subbab" id="10">Attribute id</h2>
+                    <p>Attribute <b>id</b> digunakan untuk memberi identitas unik pada elemen HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;h1 id="home"&gt;
+    Halaman Home
+&lt;/h1&gt;
+                            </pre>
+                        </div>
+
+                    <p>Setiap id hanya boleh digunakan satu kali dalam satu halaman.</p>
+
+                    <h2 class="isi-subbab" id="11">Attribute placeholder</h2>
+                    <p>Attribute <b>placeholder</b> digunakan untuk menampilkan teks petunjuk pada input.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;input 
+    type="text"
+    placeholder="Masukkan Nama"
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Teks placeholder akan hilang ketika pengguna mulai mengetik.</p>
+
+                    <h2 class="isi-subbab" id="12">Attribute value</h2>
+                    <p>Attribute <b>value</b> digunakan untuk memberi nilai awal pada input.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;input 
+    type="text"
+    value="Erlangga"
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Isi input akan otomatis terisi sesuai value.</p>
+
+                    <h2 class="isi-subbab" id="13">Boolean Attribute</h2>
+                    <p>Beberapa attribute HTML tidak membutuhkan value. Attribute seperti ini disebut boolean attribute.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;input type="text" required&gt;
+
+&lt;input type="checkbox" checked&gt;
+
+&lt;input type="text" disabled&gt;
+                            </pre>
+                        </div>
+
+                    <p>Contoh boolean attribute:
+                        <ul>
+                            <li><b>required</b> : Input wajib diisi</li>
+                            <li><b>checked</b> : Checkbox otomatis tercentang</li>
+                            <li><b>disabled</b> : Input tidak dapat digunakan</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="14">Menggunakan Banyak Attribute</h2>
+                    <p>Satu elemen HTML dapat memiliki lebih dari satu attribute.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img 
+    src="foto.jpg"
+    alt="Foto"
+    width="200"
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Setiap attribute memiliki fungsi yang berbeda.</p>
+
+                    <h2 class="isi-subbab" id="15">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat menggunakan attribute:</p>
+
+                        <ul>
+                            <li>Lupa menambahkan tanda kutip</li>
+                            <li>Salah menulis nama attribute</li>
+                            <li>Menulis attribute di luar tag pembuka</li>
+                            <li>Value tidak sesuai fungsi attribute</li>
+                            <li>Salah menggunakan id yang sama berkali-kali</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img src=foto.jpg&gt;
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;img src="foto.jpg"&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="16">Contoh Website Menggunakan Attribute</h2>
+                    <p>Berikut contoh penggunaan berbagai attribute dalam satu halaman HTML:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;title&gt;Attribute HTML&lt;/title&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;h1 id="judul"&gt;
+            Belajar HTML
+        &lt;/h1&gt;
+
+        &lt;p class="text"&gt;
+            Saya sedang belajar attribute HTML
+        &lt;/p&gt;
+
+        &lt;a 
+            href="https://youtube.com"
+            target="_blank"&gt;
+
+            YouTube
+        &lt;/a&gt;
+
+        &lt;br&gt;&lt;br&gt;
+
+        &lt;img 
+            src="foto.jpg"
+            alt="Foto"
+            width="200"
+        &gt;
+
+    &lt;/body&gt;
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="17">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami attribute HTML dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=CPvvksFsCfo" class="materi-link">
+                            <img src="https://img.youtube.com/vi/CPvvksFsCfo/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi attribute HTML di atas membantu kamu memahami cara mengatur dan menambahkan informasi pada elemen HTML. Teruslah berlatih menggunakan berbagai attribute agar semakin terbiasa membuat website yang lebih lengkap dan interaktif.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

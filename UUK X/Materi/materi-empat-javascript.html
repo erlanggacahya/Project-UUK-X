@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html" class="leftbar-active">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Manipulasi DOM JavaScript</h1>
+                    <p>Manipulasi DOM adalah cara JavaScript mengubah isi, tampilan, atau struktur halaman website secara langsung. Dengan manipulasi DOM, website dapat menjadi lebih interaktif dan dinamis tanpa perlu memuat ulang halaman.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu DOM?</h2>
+                    <p>DOM adalah singkatan dari <b>Document Object Model</b>, yaitu representasi struktur halaman HTML yang dapat diakses menggunakan JavaScript.
+                        <br>
+                    DOM memungkinkan JavaScript membaca dan mengubah elemen HTML.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Manipulasi DOM</h2>
+                    <p>Manipulasi DOM memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Mengubah isi halaman</li>
+                            <li>Mengubah style elemen</li>
+                            <li>Menambah atau menghapus elemen</li>
+                            <li>Membuat website lebih interaktif</li>
+                            <li>Merespon tindakan pengguna</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Memilih Elemen HTML</h2>
+                    <p>Sebelum memanipulasi elemen, JavaScript harus memilih elemen HTML terlebih dahulu.</p>
+
+                    <p><b class="fs-4">A. getElementById()</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("judul");
+                            </pre>
+                        </div>
+
+                    <p>Digunakan untuk memilih elemen berdasarkan id.</p>
+
+                    <p><b class="fs-4">B. querySelector()</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+document.querySelector(".card");
+                            </pre>
+                        </div>
+
+                    <p>Digunakan untuk memilih elemen menggunakan selector CSS.</p>
+
+                    <h2 class="isi-subbab" id="4">Mengubah Isi HTML</h2>
+                    <p>Properti <b>innerHTML</b> digunakan untuk mengubah isi elemen HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("judul")
+.innerHTML = "Belajar JavaScript";
+                            </pre>
+                        </div>
+
+                    <p>Isi elemen akan berubah menjadi teks baru.</p>
+
+                    <h2 class="isi-subbab" id="5">Mengubah Text</h2>
+                    <p>Properti <b>textContent</b> digunakan untuk mengubah teks elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("text")
+.textContent = "Halo Dunia";
+                            </pre>
+                        </div>
+
+                    <p>Text lama akan diganti dengan text baru.</p>
+
+                    <h2 class="isi-subbab" id="6">Mengubah Style Elemen</h2>
+                    <p>JavaScript dapat mengubah style CSS secara langsung.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("box")
+.style.backgroundColor = "blue";
+                            </pre>
+                        </div>
+
+                    <p>Background elemen akan berubah menjadi biru.</p>
+
+                    <h2 class="isi-subbab" id="7">Mengubah Warna Text</h2>
+                    <p>Style text juga dapat diubah menggunakan JavaScript.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("judul")
+.style.color = "red";
+                            </pre>
+                        </div>
+
+                    <p>Warna text berubah menjadi merah.</p>
+
+                    <h2 class="isi-subbab" id="8">Menambah Class</h2>
+                    <p>JavaScript dapat menambahkan class CSS.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("card")
+.classList.add("active");
+                            </pre>
+                        </div>
+
+                    <p>Class <b>active</b> akan ditambahkan pada elemen.</p>
+
+                    <h2 class="isi-subbab" id="9">Menghapus Class</h2>
+                    <p>Class CSS juga dapat dihapus.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("card")
+.classList.remove("active");
+                            </pre>
+                        </div>
+
+                    <p>Class active akan dihapus dari elemen.</p>
+
+                    <h2 class="isi-subbab" id="10">Toggle Class</h2>
+                    <p><b>toggle()</b> digunakan untuk menambah atau menghapus class otomatis.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("menu")
+.classList.toggle("show");
+                            </pre>
+                        </div>
+
+                    <p>Jika class belum ada maka ditambahkan, jika sudah ada maka dihapus.</p>
+
+                    <h2 class="isi-subbab" id="11">Mengubah Attribute</h2>
+                    <p>JavaScript dapat mengubah attribute HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("gambar")
+.src = "foto.jpg";
+                            </pre>
+                        </div>
+
+                    <p>Attribute src gambar akan berubah.</p>
+
+                    <h2 class="isi-subbab" id="12">Mengambil Nilai Input</h2>
+                    <p>JavaScript dapat mengambil nilai dari input.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let nama =
+document.getElementById("nama").value;
+
+console.log(nama);
+                            </pre>
+                        </div>
+
+                    <p>Isi input akan disimpan ke variabel.</p>
+
+                    <h2 class="isi-subbab" id="13">Membuat Elemen Baru</h2>
+                    <p>JavaScript dapat membuat elemen HTML baru.</p>
+
+                        <div class="materi-card">
+                            <pre>
+let p = document.createElement("p");
+                            </pre>
+                        </div>
+
+                    <p>Kode di atas membuat elemen paragraf baru.</p>
+
+                    <h2 class="isi-subbab" id="14">Menambahkan Elemen ke HTML</h2>
+                    <p>Elemen baru dapat ditambahkan ke halaman.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.body.appendChild(p);
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan ditambahkan ke body HTML.</p>
+
+                    <h2 class="isi-subbab" id="15">Menghapus Elemen</h2>
+                    <p>JavaScript dapat menghapus elemen HTML.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("box")
+.remove();
+                            </pre>
+                        </div>
+
+                    <p>Elemen dengan id box akan dihapus.</p>
+
+                    <h2 class="isi-subbab" id="16">Manipulasi DOM dengan Event</h2>
+                    <p>Manipulasi DOM sering digunakan bersama event.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function ubahText(){
+
+    document.getElementById("judul")
+    .innerHTML = "Berhasil Diubah";
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Function dijalankan saat event terjadi.</p>
+
+                    <h2 class="isi-subbab" id="17">Contoh Program Manipulasi DOM</h2>
+                    <p>Berikut contoh sederhana manipulasi DOM menggunakan JavaScript:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+    &lt;body&gt;
+
+        &lt;h1 id="judul"&gt;
+            Halo Dunia
+        &lt;/h1&gt;
+
+        &lt;button onclick="ubahText()"&gt;
+            Klik
+        &lt;/button&gt;
+
+        &lt;script&gt;
+
+            function ubahText(){
+
+                document.getElementById("judul")
+                .innerHTML = "Belajar DOM";
+
+            }
+
+        &lt;/script&gt;
+
+    &lt;/body&gt;
+
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="18">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar manipulasi DOM:</p>
+
+                        <ul>
+                            <li>Id elemen tidak sesuai</li>
+                            <li>Salah menulis nama function</li>
+                            <li>Elemen belum tersedia saat JavaScript dijalankan</li>
+                            <li>Salah menggunakan selector</li>
+                            <li>Salah menulis property style</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementByID("judul");
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+document.getElementById("judul");
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="19">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami manipulasi DOM JavaScript dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=5fb2aPlgoys" class="materi-link">
+                            <img src="https://img.youtube.com/vi/5fb2aPlgoys/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi manipulasi DOM JavaScript di atas membantu kamu memahami cara mengubah tampilan dan isi halaman website secara dinamis. Teruslah berlatih agar semakin terbiasa membuat website interaktif menggunakan JavaScript.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html" class="leftbar-active">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Flexbox & Responsive CSS</h1>
+                    <p>Flexbox dan responsive CSS adalah teknik modern dalam CSS yang digunakan untuk mengatur tata letak website agar lebih rapi, fleksibel, dan dapat menyesuaikan ukuran layar perangkat seperti laptop, tablet, maupun smartphone.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Flexbox?</h2>
+                    <p>Flexbox adalah sistem layout CSS yang digunakan untuk mengatur posisi dan susunan elemen secara fleksibel.
+                        <br>
+                    Flexbox mempermudah pengaturan elemen menjadi sejajar horizontal maupun vertikal.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+}
+                            </pre>
+                        </div>
+
+                    <p>Property <b>display: flex</b> digunakan untuk mengaktifkan flexbox.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Flexbox</h2>
+                    <p>Flexbox memiliki banyak fungsi penting dalam pembuatan website:</p>
+
+                        <ul>
+                            <li>Mengatur posisi elemen dengan mudah</li>
+                            <li>Membuat layout horizontal dan vertikal</li>
+                            <li>Mengatur jarak antar elemen</li>
+                            <li>Membuat desain lebih responsive</li>
+                            <li>Menyusun elemen secara fleksibel</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Flex Container dan Flex Item</h2>
+                    <p>Pada flexbox terdapat dua bagian utama:</p>
+
+                        <ul>
+                            <li><b>Flex Container</b> : Elemen pembungkus yang menggunakan <b>display: flex</b></li>
+                            <li><b>Flex Item</b> : Elemen di dalam flex container</li>
+                        </ul>
+
+                    <p>Contoh:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;div class="container"&gt;
+
+    &lt;div class="box"&gt;1&lt;/div&gt;
+
+    &lt;div class="box"&gt;2&lt;/div&gt;
+
+    &lt;div class="box"&gt;3&lt;/div&gt;
+
+&lt;/div&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="4">Property flex-direction</h2>
+                    <p>Property <b>flex-direction</b> digunakan untuk menentukan arah susunan elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    flex-direction: row;
+}
+                            </pre>
+                        </div>
+
+                    <p>Nilai yang sering digunakan:</p>
+
+                        <ul>
+                            <li><b>row</b> : Horizontal</li>
+                            <li><b>column</b> : Vertikal</li>
+                            <li><b>row-reverse</b> : Horizontal terbalik</li>
+                            <li><b>column-reverse</b> : Vertikal terbalik</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="5">Property justify-content</h2>
+                    <p>Property <b>justify-content</b> digunakan untuk mengatur posisi elemen secara horizontal.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    justify-content: center;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan berada di tengah secara horizontal.</p>
+
+                    <p>Beberapa nilai justify-content:</p>
+
+                        <ul>
+                            <li><b>center</b> : Tengah</li>
+                            <li><b>flex-start</b> : Awal</li>
+                            <li><b>flex-end</b> : Akhir</li>
+                            <li><b>space-between</b> : Jarak antar elemen</li>
+                            <li><b>space-around</b> : Jarak sekeliling elemen</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="6">Property align-items</h2>
+                    <p>Property <b>align-items</b> digunakan untuk mengatur posisi vertikal elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    align-items: center;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan berada di tengah secara vertikal.</p>
+
+                    <h2 class="isi-subbab" id="7">Property gap</h2>
+                    <p>Property <b>gap</b> digunakan untuk memberi jarak antar elemen flexbox.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    gap: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Setiap elemen akan memiliki jarak 20 pixel.</p>
+
+                    <h2 class="isi-subbab" id="8">Property flex-wrap</h2>
+                    <p>Property <b>flex-wrap</b> digunakan agar elemen dapat turun ke bawah jika ruang tidak cukup.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+                            </pre>
+                        </div>
+
+                    <p>Elemen akan otomatis pindah ke baris berikutnya.</p>
+
+                    <h2 class="isi-subbab" id="9">Mengatur Ukuran Flex Item</h2>
+                    <p>Ukuran elemen dapat diatur menggunakan property <b>flex</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    flex: 1;
+}
+                            </pre>
+                        </div>
+
+                    <p>Semua box akan memiliki ukuran yang sama.</p>
+
+                    <h2 class="isi-subbab" id="10">Apa itu Responsive CSS?</h2>
+                    <p>Responsive CSS adalah teknik agar tampilan website dapat menyesuaikan ukuran layar perangkat.</p>
+
+                    <p>Website responsive akan tetap nyaman digunakan di laptop, tablet, maupun smartphone.</p>
+
+                    <h2 class="isi-subbab" id="11">Fungsi Responsive CSS</h2>
+                    <p>Responsive CSS memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Membuat website nyaman di semua perangkat</li>
+                            <li>Mengatur ukuran elemen secara otomatis</li>
+                            <li>Meningkatkan pengalaman pengguna</li>
+                            <li>Membuat desain lebih modern</li>
+                            <li>Membantu tampilan mobile friendly</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="12">Menggunakan Media Query</h2>
+                    <p>Media query digunakan untuk memberikan style khusus berdasarkan ukuran layar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+@media (max-width: 600px){
+
+    body{
+        background-color: lightblue;
+    }
+
+}
+                            </pre>
+                        </div>
+
+                    <p>CSS di atas akan aktif jika ukuran layar maksimal 600 pixel.</p>
+
+                    <h2 class="isi-subbab" id="13">Mengubah Layout pada Mobile</h2>
+                    <p>Media query sering digunakan untuk mengubah layout flexbox pada perangkat mobile.</p>
+
+                        <div class="materi-card">
+                            <pre>
+@media (max-width: 600px){
+
+    .container{
+        flex-direction: column;
+    }
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Layout horizontal akan berubah menjadi vertikal pada layar kecil.</p>
+
+                    <h2 class="isi-subbab" id="14">Menggunakan Width Persen</h2>
+                    <p>Ukuran dengan persen membantu membuat layout lebih responsive.</p>
+
+                        <div class="materi-card">
+                            <pre>
+.box{
+    width: 50%;
+}
+                            </pre>
+                        </div>
+
+                    <p>Lebar box akan mengikuti ukuran layar.</p>
+
+                    <h2 class="isi-subbab" id="15">Menggunakan Max Width</h2>
+                    <p>Property <b>max-width</b> digunakan agar elemen tidak terlalu besar.</p>
+
+                        <div class="materi-card">
+                            <pre>
+img{
+    max-width: 100%;
+}
+                            </pre>
+                        </div>
+
+                    <p>Gambar akan menyesuaikan ukuran layar.</p>
+
+                    <h2 class="isi-subbab" id="16">Contoh Layout Responsive</h2>
+                    <p>Berikut contoh layout responsive sederhana:</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    gap: 20px;
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+}
+
+@media (max-width: 600px){
+
+    .container{
+        flex-direction: column;
+    }
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Pada layar kecil, box akan tersusun ke bawah.</p>
+
+                    <h2 class="isi-subbab" id="17">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar flexbox dan responsive CSS:</p>
+
+                        <ul>
+                            <li>Lupa menambahkan <b>display: flex</b></li>
+                            <li>Salah menggunakan justify-content dan align-items</li>
+                            <li>Tidak menggunakan media query</li>
+                            <li>Ukuran elemen terlalu besar</li>
+                            <li>Tampilan mobile tidak diperiksa</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    justify-content: center;
+}
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+.container{
+    display: flex;
+    justify-content: center;
+}
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="18">Contoh Website Flexbox & Responsive</h2>
+                    <p>Berikut contoh sederhana penggunaan flexbox dan responsive CSS:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+    &lt;head&gt;
+
+        &lt;style&gt;
+
+            .container{
+                display: flex;
+                gap: 20px;
+            }
+
+            .box{
+                flex: 1;
+                height: 100px;
+                background-color: blue;
+            }
+
+            @media (max-width: 600px){
+
+                .container{
+                    flex-direction: column;
+                }
+
+            }
+
+        &lt;/style&gt;
+
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;div class="container"&gt;
+
+            &lt;div class="box"&gt;&lt;/div&gt;
+
+            &lt;div class="box"&gt;&lt;/div&gt;
+
+            &lt;div class="box"&gt;&lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/body&gt;
+
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="19">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami flexbox dan responsive CSS dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=8QKOaTYvYUA" class="materi-link">
+                            <img src="https://img.youtube.com/vi/8QKOaTYvYUA/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi flexbox dan responsive CSS di atas membantu kamu memahami cara membuat layout website yang fleksibel dan mobile friendly. Teruslah berlatih agar semakin terbiasa membuat tampilan website modern dan responsive.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

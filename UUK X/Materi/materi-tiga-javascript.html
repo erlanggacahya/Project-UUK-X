@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html" class="leftbar-active">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Function & Event JavaScript</h1>
+                    <p>Function dan event adalah bagian penting dalam JavaScript untuk membuat website menjadi interaktif. Function digunakan untuk menyimpan kumpulan kode agar dapat digunakan kembali, sedangkan event digunakan untuk menjalankan kode saat terjadi aksi tertentu seperti klik tombol atau mengetik pada input.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu Function?</h2>
+                    <p>Function adalah kumpulan kode yang dapat dijalankan kapan saja saat dibutuhkan.
+                        <br>
+                    Dengan function, penulisan kode menjadi lebih rapi, singkat, dan mudah digunakan kembali.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi Function</h2>
+                    <p>Function memiliki beberapa fungsi penting:</p>
+
+                        <ul>
+                            <li>Mengelompokkan kode</li>
+                            <li>Mengurangi penulisan kode berulang</li>
+                            <li>Membuat program lebih rapi</li>
+                            <li>Mempermudah pengelolaan kode</li>
+                            <li>Membuat program lebih efisien</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="3">Membuat Function</h2>
+                    <p>Function dibuat menggunakan kata kunci <b>function</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function salam(){
+
+    console.log("Halo Dunia");
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Function di atas belum berjalan sebelum dipanggil.</p>
+
+                    <h2 class="isi-subbab" id="4">Memanggil Function</h2>
+                    <p>Function dapat dijalankan dengan memanggil nama function.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function salam(){
+
+    console.log("Halo Dunia");
+
+}
+
+salam();
+                            </pre>
+                        </div>
+
+                    <p>Function <b>salam()</b> akan dijalankan.</p>
+
+                    <h2 class="isi-subbab" id="5">Function dengan Parameter</h2>
+                    <p>Parameter digunakan untuk menerima data pada function.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function halo(nama){
+
+    console.log("Halo " + nama);
+
+}
+
+halo("Budi");
+                            </pre>
+                        </div>
+
+                    <p>Hasilnya akan menjadi <b>Halo Budi</b>.</p>
+
+                    <h2 class="isi-subbab" id="6">Function dengan Return</h2>
+                    <p><b>return</b> digunakan untuk mengembalikan nilai dari function.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function tambah(a, b){
+
+    return a + b;
+
+}
+
+console.log(tambah(5, 3));
+                            </pre>
+                        </div>
+
+                    <p>Hasilnya adalah 8.</p>
+
+                    <h2 class="isi-subbab" id="7">Arrow Function</h2>
+                    <p>Arrow function adalah penulisan function yang lebih singkat.</p>
+
+                        <div class="materi-card">
+                            <pre>
+const salam = () =&gt; {
+
+    console.log("Halo");
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Arrow function menggunakan tanda panah <b>=&gt;</b>.</p>
+
+                    <h2 class="isi-subbab" id="8">Apa itu Event?</h2>
+                    <p>Event adalah aksi yang terjadi pada halaman website.</p>
+
+                    <p>Contoh event:
+                        <ul>
+                            <li>Klik tombol</li>
+                            <li>Mengetik pada input</li>
+                            <li>Menggerakkan mouse</li>
+                            <li>Mengirim form</li>
+                        </ul>
+                    </p>
+
+                    <h2 class="isi-subbab" id="9">Event onclick</h2>
+                    <p>Event <b>onclick</b> digunakan saat elemen diklik.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button onclick="halo()"&gt;
+    Klik Saya
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Function akan berjalan saat tombol diklik.</p>
+
+                    <h2 class="isi-subbab" id="10">Menghubungkan Function dan Event</h2>
+                    <p>Function sering digunakan bersama event.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function halo(){
+
+    alert("Halo Dunia");
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Function akan dijalankan saat event terjadi.</p>
+
+                    <h2 class="isi-subbab" id="11">Event onchange</h2>
+                    <p>Event <b>onchange</b> berjalan saat isi input berubah.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;input
+type="text"
+onchange="alert('Input Berubah')"
+&gt;
+                            </pre>
+                        </div>
+
+                    <p>Browser akan menjalankan alert saat isi input berubah.</p>
+
+                    <h2 class="isi-subbab" id="12">Event onmouseover</h2>
+                    <p>Event <b>onmouseover</b> berjalan saat mouse diarahkan ke elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button
+onmouseover="alert('Mouse Masuk')"
+&gt;
+    Arahkan Mouse
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Event aktif saat mouse menyentuh tombol.</p>
+
+                    <h2 class="isi-subbab" id="13">Event onmouseout</h2>
+                    <p>Event <b>onmouseout</b> berjalan saat mouse keluar dari elemen.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;button
+onmouseout="alert('Mouse Keluar')"
+&gt;
+    Tombol
+&lt;/button&gt;
+                            </pre>
+                        </div>
+
+                    <p>Event aktif saat mouse keluar dari tombol.</p>
+
+                    <h2 class="isi-subbab" id="14">Mengubah HTML dengan Event</h2>
+                    <p>JavaScript dapat mengubah isi HTML saat event terjadi.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function ubahText(){
+
+    document.getElementById("judul")
+    .innerHTML = "Berhasil Diubah";
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Isi elemen HTML akan berubah setelah function dijalankan.</p>
+
+                    <h2 class="isi-subbab" id="15">Event Listener</h2>
+                    <p>JavaScript menyediakan <b>addEventListener()</b> untuk menambahkan event.</p>
+
+                        <div class="materi-card">
+                            <pre>
+document
+.getElementById("btn")
+.addEventListener("click", function(){
+
+    alert("Tombol Diklik");
+
+});
+                            </pre>
+                        </div>
+
+                    <p>Event listener lebih modern dibanding inline event.</p>
+
+                    <h2 class="isi-subbab" id="16">Function dengan Input</h2>
+                    <p>Function dapat digunakan untuk mengambil data dari input.</p>
+
+                        <div class="materi-card">
+                            <pre>
+function tampilNama(){
+
+    let nama =
+    document.getElementById("nama").value;
+
+    alert(nama);
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Nilai input akan ditampilkan menggunakan alert.</p>
+
+                    <h2 class="isi-subbab" id="17">Contoh Program Function & Event</h2>
+                    <p>Berikut contoh sederhana penggunaan function dan event:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+    &lt;body&gt;
+
+        &lt;h1 id="judul"&gt;
+            Halo Dunia
+        &lt;/h1&gt;
+
+        &lt;button onclick="ubahText()"&gt;
+            Klik Saya
+        &lt;/button&gt;
+
+        &lt;script&gt;
+
+            function ubahText(){
+
+                document.getElementById("judul")
+                .innerHTML = "Belajar JavaScript";
+
+            }
+
+        &lt;/script&gt;
+
+    &lt;/body&gt;
+
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="18">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar function dan event:</p>
+
+                        <ul>
+                            <li>Lupa memanggil function</li>
+                            <li>Salah menulis nama function</li>
+                            <li>Lupa tanda kurung</li>
+                            <li>Salah menulis event</li>
+                            <li>Elemen HTML tidak ditemukan</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+Function halo(){
+
+    alert("Halo");
+
+}
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+function halo(){
+
+    alert("Halo");
+
+}
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="19">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami function dan event JavaScript dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=HFaxylC7bUc" class="materi-link">
+                            <img src="https://img.youtube.com/vi/HFaxylC7bUc/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi function dan event JavaScript di atas membantu kamu memahami cara membuat website menjadi lebih interaktif. Teruslah berlatih membuat function dan berbagai event agar semakin terbiasa membuat fitur-fitur menarik pada website.</p>
+                </main>
+
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>

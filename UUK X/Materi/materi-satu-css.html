@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Bit More</title>
+<!-- LINK BOOTSTRAP -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+            <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- LINK CSS -->
+            <link rel="stylesheet" href="../style.css">
+        </head>
+
+        <body>
+<!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container">
+                    <a class="navbar-brand fs-4" href="../beranda.html">Bit More</a>
+                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon navbar-dark bg-light"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="nav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item"><a class="nav-link" href="../beranda.html">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link nav-active" href="materi-pengenalan.html">Materi</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../Berita/berita-trending.html">Berita</a></li>
+                            <li class="nav-item"><a class="nav-link" href="../tentang.html">Tentang</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- SIDEBAR-LEFT -->
+            <div class="materi">
+                <aside class="leftbar">
+                    <h4 class="leftbar-title"><i class="bi bi-book-half px-4 fs-3"></i>Pengenalan</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-pengenalan.html">Coding</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-html px-4 fs-3"></i>HTML</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-html.html">Dasar-Dasar </a></li>
+                        <li><a href="materi-dua-html.html">Tag & Elemen</a></li>
+                        <li><a href="materi-tiga-html.html">Form & Table</a></li>
+                        <li><a href="materi-empat-html.html">Link, Gambar & Multimedia</a></li>
+                        <li><a href="materi-lima-html.html">Attribute</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-css px-4 fs-3"></i>CSS</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-css.html" class="leftbar-active">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-css.html">Selector & Styling</a></li>
+                        <li><a href="materi-tiga-css.html">Warna, Font & Text</a></li>
+                        <li><a href="materi-empat-css.html">Box Model & Layout</a></li>
+                        <li><a href="materi-lima-css.html">Flexbox & Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-bootstrap px-4 fs-3"></i>Bootstrap</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-bootstrap.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-bootstrap.html">Layout & Container</a></li>
+                        <li><a href="materi-tiga-bootstrap.html">Komponen Bootstrap</a></li>
+                        <li><a href="materi-empat-bootstrap.html">Form & Navbar</a></li>
+                        <li><a href="materi-lima-bootstrap.html">Responsive</a></li>
+                    </ul><br>
+
+                    <h4 class="leftbar-title"><i class="bi bi-filetype-js px-4 fs-3"></i>JavaScript</h4>
+                    <ul class="leftbar-menu">
+                        <li><a href="materi-satu-javascript.html">Dasar-Dasar</a></li>
+                        <li><a href="materi-dua-javascript.html">Variable & Tipe Data</a></li>
+                        <li><a href="materi-tiga-javascript.html">Function & Event</a></li>
+                        <li><a href="materi-empat-javascript.html">Manipulasi</a></li>
+                        <li><a href="materi-lima-javascript.html">Interaksi & Animasi</a></li>
+                    </ul>
+                </aside>
+<!-- ISI -->
+                <main class="isi">
+                    <span class="badge">Dasar</span>
+                    <h1>Dasar CSS</h1>
+                    <p>CSS adalah bahasa yang digunakan untuk mengatur tampilan halaman website. Dengan CSS, website dapat diberi warna, ukuran, posisi, animasi, dan berbagai desain lainnya agar terlihat lebih menarik.</p>
+
+                    <h2 class="isi-subbab" id="1">Apa itu CSS?</h2>
+                    <p>CSS adalah singkatan dari <b>Cascading Style Sheets</b>, yaitu bahasa yang digunakan untuk mengatur desain dan tampilan elemen HTML.
+                        <br>
+                    Jika HTML adalah kerangka rumah, maka CSS adalah cat, dekorasi, dan tata letak rumah tersebut.</p>
+
+                    <p>Tanpa CSS, halaman website hanya akan tampil polos dengan tampilan standar browser.</p>
+
+                    <h2 class="isi-subbab" id="2">Fungsi CSS</h2>
+                    <p>CSS memiliki banyak fungsi penting dalam pembuatan website:</p>
+
+                        <ul>
+                            <li>Mengubah warna teks dan background</li>
+                            <li>Mengatur ukuran tulisan</li>
+                            <li>Mengatur posisi elemen</li>
+                            <li>Membuat animasi dan efek</li>
+                            <li>Membuat tampilan website lebih menarik</li>
+                            <li>Membuat website responsive</li>
+                        </ul>
+
+                    <p>CSS membuat website menjadi lebih modern, rapi, dan nyaman dilihat.</p>
+
+                    <h2 class="isi-subbab" id="3">Cara Menambahkan CSS</h2>
+                    <p>Terdapat 3 cara untuk menambahkan CSS ke dalam HTML:</p>
+
+                        <ul>
+                            <li>Inline CSS</li>
+                            <li>Internal CSS</li>
+                            <li>External CSS</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="4">Inline CSS</h2>
+                    <p>Inline CSS adalah CSS yang ditulis langsung di dalam tag HTML menggunakan attribute <b>style</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;h1 style="color: blue;"&gt;
+    Belajar CSS
+&lt;/h1&gt;
+                            </pre>
+                        </div>
+
+                    <p>Pada contoh di atas, teks heading akan berwarna biru.</p>
+
+                    <h2 class="isi-subbab" id="5">Internal CSS</h2>
+                    <p>Internal CSS ditulis di dalam tag <b>&lt;style&gt;</b> yang biasanya berada di dalam tag <b>&lt;head&gt;</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;style&gt;
+    h1{
+        color: red;
+    }
+&lt;/style&gt;
+                            </pre>
+                        </div>
+
+                    <p>CSS tersebut akan mengubah semua tag <b>&lt;h1&gt;</b> menjadi berwarna merah.</p>
+
+                    <h2 class="isi-subbab" id="6">External CSS</h2>
+                    <p>External CSS adalah CSS yang ditulis di file terpisah dengan ekstensi <b>.css</b>.</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;link rel="stylesheet" href="style.css"&gt;
+                            </pre>
+                        </div>
+
+                    <p>File CSS kemudian dihubungkan ke HTML menggunakan tag <b>&lt;link&gt;</b>.</p>
+
+                    <p>Contoh isi file CSS:</p>
+
+                        <div class="materi-card">
+                            <pre>
+h1{
+    color: green;
+}
+                            </pre>
+                        </div>
+
+                    <p>External CSS adalah cara yang paling sering digunakan karena lebih rapi dan mudah dikelola.</p>
+
+                    <h2 class="isi-subbab" id="7">Struktur Dasar CSS</h2>
+                    <p>CSS memiliki struktur dasar seperti berikut:</p>
+
+                        <div class="materi-card">
+                            <pre>
+selector{
+    property: value;
+}
+                            </pre>
+                        </div>
+
+                    <p>Keterangan:</p>
+
+                        <ul>
+                            <li><b>selector</b> : Elemen yang akan dipilih</li>
+                            <li><b>property</b> : Bagian yang ingin diubah</li>
+                            <li><b>value</b> : Nilai dari property</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="8">Selector CSS</h2>
+                    <p>Selector digunakan untuk memilih elemen HTML yang akan diberi style.</p>
+
+                    <p><b class="fs-4">A. Selector Tag</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+p{
+    color: black;
+}
+                            </pre>
+                        </div>
+
+                    <p>Semua tag <b>&lt;p&gt;</b> akan berubah warna menjadi hitam.</p>
+
+                    <p><b class="fs-4">B. Selector Class</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+.judul{
+    color: blue;
+}
+                            </pre>
+                        </div>
+
+                    <p>Selector class menggunakan tanda titik <b>.</b>.</p>
+
+                    <p><b class="fs-4">C. Selector ID</b></p>
+
+                        <div class="materi-card">
+                            <pre>
+#home{
+    color: red;
+}
+                            </pre>
+                        </div>
+
+                    <p>Selector id menggunakan tanda pagar <b>#</b>.</p>
+
+                    <h2 class="isi-subbab" id="9">Property CSS Dasar</h2>
+                    <p>Beberapa property CSS dasar yang sering digunakan:</p>
+
+                        <ul>
+                            <li><b>color</b> : Mengubah warna teks</li>
+                            <li><b>background-color</b> : Mengubah warna background</li>
+                            <li><b>font-size</b> : Mengatur ukuran teks</li>
+                            <li><b>width</b> : Mengatur lebar elemen</li>
+                            <li><b>height</b> : Mengatur tinggi elemen</li>
+                            <li><b>margin</b> : Mengatur jarak luar</li>
+                            <li><b>padding</b> : Mengatur jarak dalam</li>
+                        </ul>
+
+                    <h2 class="isi-subbab" id="10">Mengubah Warna Teks</h2>
+                    <p>Property <b>color</b> digunakan untuk mengubah warna teks.</p>
+
+                        <div class="materi-card">
+                            <pre>
+h1{
+    color: blue;
+}
+                            </pre>
+                        </div>
+
+                    <p>Teks heading akan berubah menjadi biru.</p>
+
+                    <h2 class="isi-subbab" id="11">Mengubah Background</h2>
+                    <p>Property <b>background-color</b> digunakan untuk mengubah warna latar belakang.</p>
+
+                        <div class="materi-card">
+                            <pre>
+body{
+    background-color: lightblue;
+}
+                            </pre>
+                        </div>
+
+                    <p>Background halaman akan berubah menjadi biru muda.</p>
+
+                    <h2 class="isi-subbab" id="12">Mengatur Ukuran Teks</h2>
+                    <p>Property <b>font-size</b> digunakan untuk mengatur ukuran tulisan.</p>
+
+                        <div class="materi-card">
+                            <pre>
+p{
+    font-size: 20px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Teks paragraf akan memiliki ukuran 20 pixel.</p>
+
+                    <h2 class="isi-subbab" id="13">Menggunakan Banyak Property</h2>
+                    <p>Satu selector dapat memiliki banyak property sekaligus.</p>
+
+                        <div class="materi-card">
+                            <pre>
+h1{
+    color: white;
+    background-color: black;
+    font-size: 40px;
+}
+                            </pre>
+                        </div>
+
+                    <p>Setiap property harus dipisahkan menggunakan tanda titik koma <b>;</b>.</p>
+
+                    <h2 class="isi-subbab" id="14">Komentar pada CSS</h2>
+                    <p>Komentar digunakan untuk memberi catatan pada kode CSS.</p>
+
+                        <div class="materi-card">
+                            <pre>
+/* Ini komentar CSS */
+                            </pre>
+                        </div>
+
+                    <p>Komentar tidak akan ditampilkan di browser.</p>
+
+                    <h2 class="isi-subbab" id="15">Kesalahan Umum Pemula</h2>
+                    <p>Beberapa kesalahan yang sering dilakukan saat belajar CSS:</p>
+
+                        <ul>
+                            <li>Lupa menambahkan titik koma <b>;</b></li>
+                            <li>Salah menulis nama property</li>
+                            <li>Salah menggunakan selector</li>
+                            <li>File CSS tidak terhubung ke HTML</li>
+                            <li>Salah menulis nama class atau id</li>
+                        </ul>
+
+                    <p>Contoh salah:</p>
+
+                        <div class="materi-card">
+                            <pre>
+h1{
+    color red
+}
+                            </pre>
+                        </div>
+
+                    <p>Contoh benar:</p>
+
+                        <div class="materi-card">
+                            <pre>
+h1{
+    color: red;
+}
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="16">Contoh Website HTML + CSS</h2>
+                    <p>Berikut contoh sederhana penggunaan HTML dan CSS:</p>
+
+                        <div class="materi-card">
+                            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+
+        &lt;style&gt;
+            h1{
+                color: blue;
+            }
+
+            p{
+                font-size: 20px;
+            }
+        &lt;/style&gt;
+
+    &lt;/head&gt;
+
+    &lt;body&gt;
+
+        &lt;h1&gt;Belajar CSS&lt;/h1&gt;
+
+        &lt;p&gt;
+            CSS membuat website lebih menarik
+        &lt;/p&gt;
+
+    &lt;/body&gt;
+&lt;/html&gt;
+                            </pre>
+                        </div>
+
+                    <h2 class="isi-subbab" id="17">Penjelasan Lebih Lanjut</h2>
+                    <p>Untuk memahami dasar CSS dengan lebih baik, kamu dapat menonton video penjelasan berikut menggunakan bahasa Indonesia dan cocok untuk pemula.</p>
+
+                        <a href="https://www.youtube.com/watch?v=OEV8gMkCHXQ" class="materi-link">
+                            <img src="https://img.youtube.com/vi/OEV8gMkCHXQ/hqdefault.jpg" alt="Youtube">
+                        </a>
+
+                    <p>Semoga materi dasar CSS di atas membantu kamu memahami cara mempercantik tampilan website. Teruslah mencoba berbagai property CSS agar semakin terbiasa membuat desain website yang menarik dan modern.</p>
+                </main>
+                
+            </div>
+<!-- FOOTER -->
+            <footer>
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <h4 class="fw-bold">Bit More</h4>
+                            <p class="text-secondary mt-3">
+                            Platform belajar coding dan berita teknologi modern untuk programmer masa kini. Belajar HTML, CSS, JavaScript.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Menu</h5>
+                            <a href="../beranda.html" class="footer-link">Beranda</a>
+                            <a href="../Materi/materi-pengenalan.html" class="footer-link">Materi</a>
+                            <a href="../Berita/berita-trending.html" class="footer-link">Berita</a>
+                            <a href="../tentang.html" class="footer-link">Tentang</a>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <h5>Kontak</h5>
+                            <p class="text-secondary">
+                            <i class="bi bi-envelope"></i>
+                            support@bitmore.com
+                            </p>
+
+                            <div class="d-flex gap-3 fs-5 mt-3">
+                            <a href="" class="footer-kontak"><i class="bi bi-instagram"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-facebook"></i></a>
+                            <a href="" class="footer-kontak"><i class="bi bi-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="border-secondary my-4">
+                    <div class="text-center text-secondary">
+                    © 2026 EduCode. All Rights Reserved.
+                    </div><br>
+                </div>
+            </footer>
+
+
+
+<!-- SCRIPT -->
+            <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+            <script>
+                AOS.init()
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        </body>
+    </html>
